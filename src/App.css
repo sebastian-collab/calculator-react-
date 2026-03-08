@@ -1,0 +1,31 @@
+.container{
+  margin:0;
+  height:100vh;
+
+  display:flex;
+  justify-content:center; 
+}
+
+.calFrame{
+  width:400px;
+  height:600px;
+  background-color:#eaeaea;
+
+  display:flex;
+  flex-direction:column;
+}
+
+.top{
+  height:20%;
+  text-align: right;
+  margin-top: 5%;
+}
+
+.bottom{
+  flex:1;
+  margin-left: 10px;
+  display:grid;
+  grid-template-columns: repeat(4, 1fr); 
+  grid-template-rows: repeat(4, 1fr);    
+  gap:10px; 
+}
